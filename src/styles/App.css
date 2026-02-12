@@ -1,0 +1,202 @@
+:root {
+  --bg-dark: #242424;
+  --bg-light: #ffffff;
+  --card-dark: #1a1a1a;
+  --card-light: #f9f9f9;
+  --text-dark: #ffffff;
+  --text-light: #213547;
+  --primary: #646cff;
+  --primary-hover: #535bf2;
+  --success: #28a745;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --border-radius: 12px;
+  --transition: 0.3s;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: var(--card-dark);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  min-width: 300px;
+  text-align: center;
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+button {
+  margin: 0.4rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 1em;
+  border-radius: var(--border-radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+button:hover {
+  border-color: var(--primary);
+}
+
+button:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+input {
+  width: 280px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #1f1f1f;
+  color: white;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: #444;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  margin-bottom: 0.5rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--border-radius);
+  transition:
+    background var(--transition),
+    transform var(--transition);
+}
+
+li:hover {
+  background-color: #444;
+  transform: translateX(5px);
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+li button {
+  margin-left: 0.5rem;
+  font-size: 0.9em;
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: var(--bg-light);
+    color: var(--text-light);
+  }
+
+  .card {
+    background-color: var(--card-light);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  input {
+    background-color: #f0f0f0;
+    color: #000;
+  }
+
+  li {
+    background-color: #eee;
+    color: #000;
+  }
+
+  li:hover {
+    background-color: #ddd;
+  }
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 4px;
+}
+
+.primary {
+  background: #f163c4;
+  color: white;
+}
+
+.secondary {
+  background: #dabbe3;
+  color: black;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #222;
+  border-radius: 10px;
+}
